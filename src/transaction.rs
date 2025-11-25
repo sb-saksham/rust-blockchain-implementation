@@ -1,5 +1,5 @@
 use k256::ecdsa::{
-        Signature, SigningKey, VerifyingKey, signature::{Signer, SignerMut, Verifier}};
+        Signature, SigningKey, VerifyingKey, signature::{Signer, Verifier}};
 use hex;
 use k256::sha2::{Digest, Sha256};
 use rand_core::OsRng;
