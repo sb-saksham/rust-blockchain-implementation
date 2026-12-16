@@ -1,0 +1,35 @@
+[33mcommit cdfd9a700ddba836dd52412584c14f424cfca80e[m[33m ([m[1;36mHEAD -> [m[1;32mmain[m[33m)[m
+Author: sam-sepiol <sam@sepiol.com>
+Date:   Tue Nov 25 23:57:39 2025 +0530
+
+    Completed project with Readme, main.rs to test blockchain
+
+[33mcommit acf779156f413525d968616f36e300a79f0f394f[m
+Author: sam-sepiol <sam@sepiol.com>
+Date:   Tue Nov 25 23:56:52 2025 +0530
+
+    Minor update transaction.rs: removed unused import
+
+[33mcommit 00bbc8c597f87fab345f10f5e5def7181c9244b4[m
+Author: sam-sepiol <sam@sepiol.com>
+Date:   Tue Nov 25 23:56:07 2025 +0530
+
+    Completed final blockchain struct
+
+[33mcommit 443111180996564b525f364fbfe24285a919dba2[m
+Author: sam-sepiol <sam@sepiol.com>
+Date:   Tue Nov 25 23:55:36 2025 +0530
+
+    Completed block struct and its functionality
+
+[33mcommit 63117daaf7cdff7e30babf872cd8ea6deed1f6f7[m
+Author: sam-sepiol <sam@sepiol.com>
+Date:   Tue Nov 25 23:54:58 2025 +0530
+
+    Completed transaction struct and its impl
+
+[33mcommit 8ffa4a24ecdee84878a1a242ba41c0a965464e6f[m
+Author: sam-sepiol <sam@sepiol.com>
+Date:   Tue Nov 25 23:44:29 2025 +0530
+
+     initialized project and installed required packages
